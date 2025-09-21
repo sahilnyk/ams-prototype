@@ -8,10 +8,10 @@ classifier = cv2.CascadeClassifier('haarcascade_frontalface_default.xml')
 
 model = load_model("final_model.h5")
 
-URL = 'http://192.168.33.78:8080/shot.jpg'
+URL = 'http://192.168.29.241:8080/shot.jpg'
 
 def get_pred_label(pred):
-    labels = ["akash","chandru","rakesh","shiva","siddhant"]
+    labels = ['sahil', 'subhranshu']
     return labels[pred]
 
 def preprocess(img):

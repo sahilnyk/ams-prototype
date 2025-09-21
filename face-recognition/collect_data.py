@@ -2,9 +2,9 @@ import cv2
 import urllib
 import numpy as np
 
-classifier = cv2.CascadeClassifier(r"C:/Users/heyja/OneDrive/Desktop/Face Detection/Face Detection/haarcascade_frontalface_default.xml")
+classifier = cv2.CascadeClassifier(r"/Desktop/face-recognition/face-recognition/haarcascade_frontalface_default")
 
-url = "http://192.168.48.134:8080/shot.jpg"
+url = "http://10.235.3.158:8080/shot.jpg"
 
 
 data = []
